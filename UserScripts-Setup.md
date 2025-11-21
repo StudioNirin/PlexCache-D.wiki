@@ -6,7 +6,7 @@ Ok, so yes, you already installed these in the previous section on "Creating the
 
 But the problem is, if you ever restart your Unraid server, those python dependencies will be removed. Only the community app of 'Python' will be kept. So  in order to keep them running, we will add in some lines to the script that triggers PlexCache-R to run. So on to step 2 - 
 
-## 2. The User Scripts Plugin
+#### 2. The User Scripts Plugin
 You can use the User Scripts plugin to run your script. If you haven't installed the User Scripts plugin yet, you can do so by following the instructions on the [Unraid forums](https://forums.unraid.net/topic/48286-plugin-ca-user-scripts/).
 
 Once you have installed the User Scripts plugin, you can create a new script and paste this into it:
@@ -24,5 +24,5 @@ I recommend using Cron though. I use midnight every day as my setup at the momen
 
 Remember to click on Apply to save your changes before closing the User Scripts plugin.
 
-## Please ensure to replace the placeholder paths and commands with those that suit your specific setup.
+### Please ensure to replace the placeholder paths and commands with those that suit your specific setup.
 
