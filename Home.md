@@ -20,5 +20,4 @@ There are other methods to run the PlexCache-R script, but I've only tested and 
 [UserScripts Setup](https://github.com/bexem/PlexCache/wiki/UserScripts)
 
 Notes
-[Additional Notes](https://github.com/bexem/PlexCache/wiki/Additional-notes)
-I hope this wiki provides you with the information you need to fully utilize PlexCache-R. Enjoy!
+Log files are saved in a subfolder of your plexcache directory called 'logs'. Imaginative I know. 
