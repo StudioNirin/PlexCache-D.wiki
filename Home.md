@@ -10,12 +10,13 @@ It might work on other linux-based systems, and maybe even other operating syste
 ### Start Here
 To get started, explore the following pages in the wiki:
 
-Configure the script:
-[Setting up Plex Cache with Python](https://github.com/bexem/PlexCache/wiki/Setting-up-Plex-Cache-with-Python)
-Run the plexcache script using one of this methods:
-[Chronos Configuration](https://github.com/bexem/PlexCache/wiki/Chronos-configuration)
-[UserScripts](https://github.com/bexem/PlexCache/wiki/UserScripts)
-Using python directly on your system: for useful - but not specific - instructions, have look at the [UserScripts](https://github.com/bexem/PlexCache/wiki/UserScripts) and [Setting up Plex Cache with Python](https://github.com/bexem/PlexCache/wiki/Setting-up-Plex-Cache-with-Python) pages.
+Step 1: Configure the script:
+[Setting up Plex Cache with Python](https://github.com/StudioNirin/PlexCache-R/wiki/Setting-up-Plex-Cache-with-Python)
+
+Step 2: Run PlexCache-R:
+There are other methods to run the PlexCache-R script, but I've only tested and use the UserScripts one, so that's all I'll list here for now. 
+[UserScripts Setup](https://github.com/bexem/PlexCache/wiki/UserScripts)
+
 Notes
 [Additional Notes](https://github.com/bexem/PlexCache/wiki/Additional-notes)
-I hope this wiki provides you with the information you need to fully utilize PlexCache. Enjoy your media management journey!
+I hope this wiki provides you with the information you need to fully utilize PlexCache-R. Enjoy!
