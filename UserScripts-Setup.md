@@ -26,3 +26,5 @@ Remember to click on Apply to save your changes before closing the User Scripts 
 
 ### Please ensure to replace the placeholder paths and commands with those that suit your specific setup.
 
+## Mover Exclusions
+Plexcache automatically creates a `plexcache_mover_files_to_exclude.txt` file which is designed to prevent Unraid's Mover from moving cached files until they're no longer needed. This needs to be added to Mover via the `Ignore files and folders listed inside of a text file` option. 
