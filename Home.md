@@ -18,4 +18,5 @@ There are other methods to run the PlexCache-R script, but I've only tested and 
 [UserScripts Setup](https://github.com/bexem/PlexCache/wiki/UserScripts)
 
 #### Notes
-Log files are saved in a subfolder of your plexcache directory called 'logs'. Imaginative I know. 
+1. Log files are saved in a subfolder of your plexcache directory called 'logs'. Imaginative I know. 
+2. For the `plexcache_mover_files_to_exclude.txt` to work, you need to add it to Mover as an exception text file. 
