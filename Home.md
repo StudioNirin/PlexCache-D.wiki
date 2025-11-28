@@ -15,7 +15,7 @@ Running the [Setup Script](https://github.com/StudioNirin/PlexCache-R/wiki/Plexc
 
 #### Step 2: Run PlexCache-R:
 There are other methods to run the PlexCache-R script, but I've only tested and use the UserScripts one, so that's all I'll list here for now. 
-[UserScripts Setup](https://github.com/bexem/PlexCache/wiki/UserScripts)
+[UserScripts Setup](https://github.com/StudioNirin/PlexCache-R/wiki/UserScripts-Setup)
 
 #### Notes
 1. Log files are saved in a subfolder of your plexcache directory called 'logs'. Imaginative I know. 
