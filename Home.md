@@ -11,7 +11,7 @@ It might work on other linux-based systems, and maybe even other operating syste
 To get started, explore the following pages in the wiki:
 
 #### Step 1: Configure the script:
-Running the [Setup Script](https://github.com/StudioNirin/PlexCache-R/wiki/Plexcache-Setup-File) and generating your plexcache_settings.json file.
+Running the [Setup Script](https://github.com/StudioNirin/PlexCache-R/wiki/Plexcache%E2%80%90R-Setup-File) and generating your plexcache_settings.json file.
 
 #### Step 2: Run PlexCache-R:
 There are other methods to run the PlexCache-R script, but I've only tested and use the UserScripts one, so that's all I'll list here for now. 
