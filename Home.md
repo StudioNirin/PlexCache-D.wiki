@@ -1,4 +1,4 @@
-# PlexCache Home
+# PlexCache-R Home
 
 Welcome to the PlexCache wiki! This is your ultimate resource for understanding and making the most out of the PlexCache Python scripts, a little but powerful tool to automate your Plex media management.
 
