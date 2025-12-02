@@ -8,7 +8,7 @@ This project has been designed and tested for Unraid. Though I've made a lot of 
 It might work on other linux-based systems, and maybe even other operating systems, but I haven't tested any of it. If you do test it yourself, and come across any issues, let me know and I'll see what I can do to improve things. No guarantees though, I'm more focused on the Unraid implementation for now. 
 
 AlienTech42 has already done a really helpful video on the original PlexCache installation, and for now it's the best video-based resource. 
-The install process is pretty much the same for PlexCache-R. However there are some settings in the setup.py that are either in a different place, or are completely removed/altered/added. So don't follow the video religiously!
+The install process is pretty much the same for PlexCache-R. However there are some settings in the setup.py that are either in a different place, or are completely removed/altered/added. So don't follow the video religiously! This Wiki now has full written instructions and descriptions of all the current settings and options (which didn't exist when this video was made). 
 https://www.youtube.com/watch?v=9oAnJJY8NH0
 
 ### Start Here
