@@ -23,4 +23,6 @@ There are other methods to run the PlexCache-R script, but I've only tested and 
 
 #### Notes
 1. Log files are saved in a subfolder of your plexcache directory called 'logs'. Imaginative I know. 
-2. For the `plexcache_mover_files_to_exclude.txt` to work, you need to add it to Mover as an exception text file. 
+2. For the `unraid_mover_exclusions.txt` to work, you need to add it to Mover Tuner as an exception text file.
+    You can manually add custom entries to this file, as long as you add them above the marker line ("### Plexcache exclusions below this line")
+
