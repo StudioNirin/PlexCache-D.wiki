@@ -11,7 +11,7 @@ AlienTech42 has already done a really helpful video on the original PlexCache in
 The install process is pretty much the same for PlexCache-R. However there are some settings in the setup.py that are either in a different place, or are completely removed/altered/added. So don't follow the video religiously! This Wiki now has full written instructions and descriptions of all the current settings and options (which didn't exist when this video was made). 
 https://www.youtube.com/watch?v=9oAnJJY8NH0
 
-### Start Here
+## Start Here
 To get started, explore the following pages in the wiki:
 
 
