@@ -11,10 +11,12 @@ You can use the User Scripts plugin to run your script. If you haven't installed
 
 Once you have installed the User Scripts plugin, you can create a new script and paste this into it:
 
-`#!/bin/bash`  
-`cd /mnt/user/appdata/plexcache`  
-`pip3 install -r requirements.txt`  
-`python3 /mnt/user/appdata/plexcache/plexcache_app.py`  
+```bash
+#!/bin/bash
+cd /mnt/user/appdata/plexcache
+pip3 install -r requirements.txt
+python3 /mnt/user/appdata/plexcache/plexcache_app.py
+```
 
 This will move the script to your plexcache script folder, install the dependencies (or, if they're already installed, will automatically confirm and move on), and then trigger the PlexCache-R script. 
 
