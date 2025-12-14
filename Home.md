@@ -12,11 +12,7 @@ The install process is pretty much the same for PlexCache-R. However there are s
 https://www.youtube.com/watch?v=9oAnJJY8NH0
 
 ## Start Here
-To get started, explore the following pages in the wiki:
-
-
 ***
-
 ### Step 1: Getting the Files
 
 Put the files from this Repo into a known folder on your Unraid server. I use the following:
