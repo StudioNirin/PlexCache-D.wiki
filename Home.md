@@ -41,6 +41,9 @@ There are other methods to run the PlexCache-R script, but I've only tested and 
 There are a few command-line arguments and other settings that are mostly not necessary to change, but are helpful in certain situations such as debugging issues etc, so those are all listed [HERE](https://github.com/StudioNirin/PlexCache-R/wiki/Advanced-Options-and-Command-Line-Arguments). 
 
 
+
+***
+
 ### Notes
 1. Log files are saved in a subfolder of your plexcache directory called 'logs'. Imaginative I know. 
 2. For the `unraid_mover_exclusions.txt` to work, you need to add it to Mover Tuner as an exception text file.
