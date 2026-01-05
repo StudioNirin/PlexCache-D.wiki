@@ -1,5 +1,8 @@
+### V2.0 Note 
+This page has not yet been updated with the V2.0 new options. If you have any issues or questions, please post a new Issue on github. The new settings should be largely self-explanatory, and this guide should still be useful for the vast majority. 
+
 ## Generating your plexcache_settings.json file
-This guide provides step-by-step instructions on setting up Plex Cache using Python. The instructions below are applicable to Unraid. 
+This guide provides step-by-step instructions on setting up Plex Cache using Python. The instructions below are applicable to Unraid.
 
 I have used `/mnt/user/appdata/plexcache/` as my folder for PlexCache-R, but you can install it wherever you prefer. 
 Just make sure to 
