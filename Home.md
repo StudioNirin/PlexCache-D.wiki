@@ -2,6 +2,9 @@
 
 Welcome to the PlexCache wiki! This is your ultimate resource for understanding and making the most out of the PlexCache Python scripts, a little but powerful tool to automate your Plex media management.
 
+## Migrating from previous version?
+Go to the [Migration](https://github.com/StudioNirin/PlexCache-R/wiki/Migration-from-old-versions) help page for some additional details.
+
 ## Need Assistance?
 This project has been designed and tested for Unraid. Though I've made a lot of alterations and improvements, so all the edge-cases have almost certainly not been ironed out yet. Please leave a post in 'Issues' and let me know if anything breaks or throws an error. 
 
