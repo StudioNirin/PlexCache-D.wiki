@@ -1,4 +1,4 @@
-# UserScripts Setup
+# PlexCache‐R UserScripts Setup
 
 ## Running PlexCache-R on Unraid using UserScripts
 
