@@ -3,7 +3,9 @@
 Welcome to the PlexCache wiki! This is your ultimate resource for understanding and making the most out of PlexCache-D, a powerful tool to automate your Plex media file management.
 
 ## Migrating data from previous version?
-Once you have installed the docker container, you can then migrate much of your data from the script version of PlexCache. Go to the [Migration](https://github.com/StudioNirin/PlexCache-R/wiki/Migration-from-old-versions) help page for some additional details.
+Once you have installed the docker container, you can then migrate much of your data from the script version of PlexCache. Go to the [Migration](https://github.com/StudioNirin/PlexCache-R/wiki/Migration-from-old-versions) help page for some additional details. 
+
+Throughout this WIKI, anything that specifies PlexCache-R is referring to any version of PlexCache that is being run using the userscript method. The new dockerised version will be referred to as PlexCache-D. 
 
 ## Need Assistance?
 This project has been designed and tested for Unraid. Though I've made a lot of alterations and improvements, so all the edge-cases have almost certainly not been ironed out yet. Please leave a post in 'Issues' and let me know if anything breaks or throws an error. 
