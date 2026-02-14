@@ -1,6 +1,8 @@
 ## Work in Progress, may not be up to date yet with the PlexCache-D v3 release 
 
-### These instructions should still work with PlexCache v2.1.2 LTS branch, which was the last version of PlexCache-R. 
+#### These instructions should still work with PlexCache v2.1.2 LTS branch, which was the last version of PlexCache-R. 
+
+***
 
 ### Step 1: Getting the Files
 
