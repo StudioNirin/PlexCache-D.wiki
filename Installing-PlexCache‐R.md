@@ -22,3 +22,6 @@ Running the [Setup Script](https://github.com/StudioNirin/PlexCache-R/wiki/Plexc
 ### Step 3: Run PlexCache-R:
 There are other methods to run the PlexCache-R script, but I've only tested and use the UserScripts one, so that's all I'll list here for now. 
 [UserScripts Setup](https://github.com/StudioNirin/PlexCache-R/wiki/UserScripts-Setup). Click the link for full instructions and guidance. 
+
+
+https://github.com/StudioNirin/PlexCache-D/wiki/Advanced-Options-and-Command-Line-Arguments
