@@ -53,7 +53,8 @@ Once you have installed Python and the required modules, you can run the setup s
 
 For guidance on each of the setup questions/options, look at the [Setup File Guide](https://github.com/StudioNirin/PlexCache-D/wiki/Plexcache%E2%80%90R-Setup-File)
 
-**
+***
+
 ## Running PlexCache-R on Unraid using UserScripts
 
 ### Step 1: Install Required Dependencies
